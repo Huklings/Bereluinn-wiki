@@ -52,6 +52,17 @@ Her half-working tapestry. Like every tapestry, it embodies its essence rather t
 ### Her shadow
 Her mantle bends her toward giving herself away. Near her, people sacrifice far too much for far too little, and her church finds it easy to ask the same of others (5.2).
 
+## Signs and sayings (decided 16 Nov)
+([[Folklore Lessons]] lesson 8; worked out in [Signs and Sayings, Batch 1](https://claude.ai/artifact/NN22fgNTShuYQBPrSyoyDX).)
+- **What people ask her for:** strength in grief, help through a famine winter, a safe moon night, the courage to give.
+- **Sign, the half-face:** a palm over half the face, for mourning and thanks.
+- **Sayings:** "For the many." "And the one remembered." / "Big shard up, doors shut." / The folk answer to her tithe-takers: "She gave herself. Don't give me." Grandmother's saying: "First slice to the door": the first slice of a new loaf goes to whoever knocks next.
+- **Marker of the holy, the half-mask:** a plain half-mask of wood or tin over the door of every almshouse, granary and house of mourning. Where the mask hangs, nobody is turned away.
+- **Taboo:** never point at the broken moon. You nod at it, or lose a finger (or a tooth, depending on the village).
+- **Rites:** still water is covered on moon nights; at her almshouses everyone, lord or beggar, eats at **the one table**, and nobody pays.
+- **Light and shadow:** honouring sacrifice; "For the many" in a tax collector's mouth. Her church says the first slice is a tithe; grandmothers say it's just manners.
+- **Hooks:** a beggar follows the knock to the same house every baking day; a lord's men nail a half-mask over a granary they mean to empty; a child points at the moon on a moon night, and something answers.
+
 ## Reading it together (suggestions, not canon)
 - **The veil may be her.** If her essence walls the tapestries off from the world, [[The Veil]] could be what remains of her. A thin veil is her wearing thin. Cultists of [[The Gods of Desirenthropy]] who thin it on purpose are tearing at a dead goddess.
 - **Her form is unknown because she has none now.** She is a moon in pieces and a wall between worlds.

@@ -67,7 +67,7 @@ How death, souls and resurrection work. Several gods and peoples have a piece of
 - This is how humans' "freedom" works in practice: with no church of their own maker holding them, humans are painted by whatever they worship, and gods compete for their devotion, not for a price.
 
 ### What follows (suggestions, not canon)
-- **Folklore:** "You're painted by what you kneel to." Some old folk refuse to pray to anything on their last day, so they "go as they were".
+- **Folklore:** "You're kept by what you kneel to." (Reworded 16 Nov: "painting" is our word for the mechanism, not one people in the world use.) Some old folk refuse to pray to anything on their last day, so they "go as they were".
 - **Folklore:** "Mind your *if*s on the field." Soldiers' saying: never bargain with a god in battle, because Ironoath is listening. Sergeants slap recruits who start a prayer with "if you help me".
 - **Folklore:** at a funeral one chair is left empty "for whoever comes", since nobody is sure which god the soul was painted for.
 - **Contested souls.** A god whose oath is in Ironoath's book may feel cheated when the soul goes elsewhere. Gods argue it out between themselves, at a distance, never with mortals in person.

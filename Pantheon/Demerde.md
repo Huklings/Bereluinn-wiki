@@ -22,6 +22,9 @@ Demeter, the Greek goddess of grain and harvest, blended with German *Erde*, "ea
 - **It lives in [[Greenhand]]'s tapestry,** at its hearth.
 - **The Wendfolk's hearth patron,** beside Greenhand, their maker.
 
+## Banking the hearth (decided 16 Nov)
+- Each night the hearth's last embers are banked under ash so the fire never fully dies, with the words **"Sleep warm, wake warm."** Never step over a hearth or spit in it. See [[Greenhand#Signs and sayings (decided 16 Nov)]].
+
 ## Open questions
 - What is it? A being that was always in the tapestry, or something that grew there?
 - Does it answer prayers, and how?

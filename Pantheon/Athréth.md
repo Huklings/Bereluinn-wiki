@@ -44,7 +44,7 @@ His mantle has bent him toward waiting until he cannot let anything go (the way 
 - **He and his apprentices made the Airden,** the first elves, deep in [[The Elden Era]], a bit after the dwarves. Several apprentices later became gods, such as [[Gaesín]] and [[Faelath]]. Together they are the Cirenoth ([[Elven Pantheon#The Cirenoth (decided 13 Nov 2026)]]).
 - **His circle was proud** and gave the Airden far more raw creation magic than other peoples. The other wizard-lords stepped in when the Airden marched for land: some say the first true wizard war.
 - **The rework.** Spent, the Cirenoth retreated, limited elven numbers and reworked the elves: less magic, more numerous.
-- **Kin trees** hold the magic cut out of the Airden. Their roots reach his Waiting Wood, and a soul is reborn only near a living kin tree.
+- **Kin trees** were there from the Airden's time (24 Nov 2026) and hold the magic cut out of the Airden; the rework weakened the elves, not the trees. Those from Airden times are **Airden trees**. Their roots reach his Waiting Wood, and a soul is reborn only near a living kin tree. A kin tree is not his for certain: like anything else, it can be claimed by another god and corrupted into an anchor for that god's tapestry (confirmed 24 Nov 2026).
 - **The rework is a wound** for some elves, above all the [[Northern Elves]], who already distrust their maker.
 - Full summary: [[Aelnor#The Airden (decided 13 Nov 2026)]].
 

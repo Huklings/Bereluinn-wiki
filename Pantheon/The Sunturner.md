@@ -54,6 +54,17 @@ From Clytie's myth, where devotion tips into obsession: her mantle bends hope in
 - **The Day's Eye:** "daisy" comes from Old English *dæges eage*, because it opens at dawn and closes at dusk. Could serve as a regional or older title.
 - **The Waking Lotus:** from the Egyptian god Nefertem, "Water-Lily of the Sun".
 
+## Signs and sayings (decided 16 Nov)
+([[Folklore Lessons]] lesson 8; worked out in [Signs and Sayings, Batch 2](https://claude.ai/artifact/XWTVEJs9u4j98znw7SiP1L).)
+- **What people ask her for:** a fever to break, a safe birth (her midwives), a good start to a venture or an apprenticeship.
+- **Sign, the opening hand:** a fist raised and opened upward, like a flower opening to the sun; made at the start of work, at a sickbed, and to greet a healer.
+- **Sayings:** grandmother's saying: "What starts at dusk ends in the dark." When ambition goes too far: "She turns, you burn." The Order's dawn call is in [[Order of the Rising Sun]].
+- **Marker of the holy, turnflowers in the window:** a pot of marigolds or other sun-turning flowers in the window means a sickbed inside. Knock softly, and bring something.
+- **Rite, turning the bed:** a sick person's bed is turned so they wake facing the dawn. A new apprentice's first day starts at sunrise.
+- **Taboo:** never start anything (a journey, a venture, a marriage) at dusk.
+- **Light and shadow:** hope and new starts; striving that won't stop even when it kills you. The Bud's folk accept that many babies die, and call her healers proud for fighting it.
+- **Hooks:** a merchant starts his venture at dusk out of spite, and the town waits for it to fail; thieves use the turnflowers to find houses busy at a sickbed; an Order call heard from the ridge before any raider has been seen.
+
 ## Connections
 - [[Order of the Rising Sun]]: her armed order.
 - [[Aelnor]]: sun elves serve in her order (10.10). **Decided 29 Oct:** she is one of the gods the elves worship, and only the Aelnor invoke her in battle, as a more benevolent warrior goddess than [[Faelath]].

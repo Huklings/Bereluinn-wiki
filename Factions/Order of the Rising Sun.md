@@ -54,6 +54,10 @@ The name ties the Order to [[The Sunturner]] and her Ambition domain: as the sun
 - **Its founding (decided 22 Oct):** the Order began about 600 years ago, in [[The Sundering]], when knights of the human border kingdom followed one of their own, the wizard who would ascend as [[The Sunturner]]. The kingdom outlived the war and later became one of the old countries. So the Order is older than the Levont and serves a goddess who was once one of its people.
 - **Emergency powers:** wartime powers that nobody formally revoked.
 
+## The dawn call (decided 16 Nov)
+- At dawn, and before a charge, the knights call and answer: **"The sun rises!" "And so do we!"** (from the motto, whose wording isn't final; shape from the Sikh *jaikara*).
+- Southern lords' saying: **"When you hear the sun rise, count your coin."**
+
 ## Inside the Order
 | Group | What they want |
 | --- | --- |

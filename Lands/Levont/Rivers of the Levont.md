@@ -36,7 +36,7 @@ A feasibility study checked every river against how real rivers behave ([Levont 
 | # | River (working name) | Rises in | Reaches the sea at | Length | What it does |
 | --- | --- | --- | --- | --- | --- |
 | 1 | **Plains River** | The March, at the main gate | The V-shaped bay on the south coast | About 300 km | The pass road follows its valley, so the main gate sits at its head. It waters the plains (slot 6) and slot D |
-| 2 | **Basin River** | The Veingold uplands | The same bay, from the east | About 250 km | Drains the central basin (slot F). Its tributary from the north brings water off the divide |
+| 2 | **Basin River** | The southern mountains (your drawing, 24 Nov); its tributary the Goldbach comes from the Veingold uplands | The same bay, from the east | About 250 km | Drains the central basin (slot F). Its tributary from the north brings water off the divide |
 | 3 | **Marsh River** | The Veingold uplands, with a tributary from the mountains northeast of the capital | A delta on the north coast | About 170 km, plus a 150 km tributary | The delta *is* the marshes (slot 4): the reason the land there is wet, and why the old elven cities stood on it |
 | 4 | **Capital stream** | The crook | The capital's own small bay | About 90 km | Fresh water for the capital, and not much more |
 | 5 | **G river** | The northwest interior | The north coast | About 120 km | Gives slot G a small harbour of its own |
@@ -105,6 +105,56 @@ Dwarves cut channels along the old elven rivers during the ascension war, withou
 | 8 | The estuary | *Cumar* | where rivers meet | Comber |
 
 Humans who don't know *avenn* means river say "the Mallon River": a river-river, just like the Avon. The salt lake as "tears" ties it to the Martyr's tears, a reading the Martyr's church would like.
+
+## Tributaries (decided 24 Nov 2026)
+You drew the tributaries on the main map (map.kra, rivers layer); the names were fitted to your drawing and approved on 24 Nov. The Dovan is the long river that rises in the southern mountains and runs to Cumar (from your drawing).
+
+![[Levont tributaries - Mallon and Dovan.png]]
+
+**The naming rule:** the bigger the water, the older the name. Rivers you can't wade keep Elvish names; streams you can wade are named by whoever farms or mines beside them (Anglo-Saxon in the farm country, German in the uplands and river country, Dwarvish for springs the dwarves found first). A small stream with an Elvish name means something happened there.
+
+| Tributary | Joins | Name from | What it is |
+| --- | --- | --- | --- |
+| **The Barnan** | Mallon, upper north fork | Elvish *Bearnán*, "little stream of the pass" (*bearn* + *-án*); farmers think it means "barn river" | Comes down from the March; the gate road follows it. Travellers leaving the Levont drink a cup of it at the gate |
+| **The Wardbrook** | Mallon, north bank | Common tongue, after the garrisoned way stations ("wards"); old people still say **the Mudbrook** | Floods in spring and cuts the road |
+| **The Newsel**, or **the Woebourne** | Mallon, south bank, from the Ridge hills | Elvish *Neuisel*, "the waterless" (*ne-* + *uisel*); heard as "news". Ackerdean farmers say the Woebourne | Runs only in wet years and is said to bring bad news (from real English "woe waters"). Implies chalk or limestone in the Ridge hills (suggestion) |
+| **The Kettenbach** | Dovan, by the confluence | German, "chain brook" | Where Strommund anchored its river chains in the War of the Toll Chains; iron rings still in the rocks. "Paid at the Kettenbach" = robbed politely |
+| **The Aldwater** | Dovan, south bank | Old English, "old water" | A long farm-country stream; perhaps Aldbury stands on it (open) |
+| **The Cut** (elves: *Créath*, "the wound") | Dovan, north bank | Common tongue; Elvish from Gaelic *créacht*, wound | A stream the dwarves straightened and walled in the ascension war ([[The Channels]]). The [[The Riverwatch\|Riverwatch]] hall stands on the Dovan near it |
+| **The Sulzbach** | Dovan, south bank | German *Sulz*, brine | Brine springs along it; boiled salt that undercuts the Darlon salt trade |
+| **The Rellan** | Dovan, north bank | Elvish *Réalthán*, "little star" | A moon shard fell in its valley; children hunt its gravel for star-glass |
+| **The Goldbach** (dwarves: *Gulmtharn*, "gold tears") | Dovan, from the north-east | Dwarvish *gulm* + *tharn*; miners' German translation | Comes down from the Veingold uplands; fine gold in its gravel, mine-washing muddies the water downstream |
+
+The sayings, folklore and hooks for each stream are in the doc [Tributaries of the Levont rivers, batch 1](https://claude.ai/artifact/FdQMkM33TVM7JXuEruvTJS) and stay **suggestion, not canon** until picked. All the tributaries on your drawing are now named (see below).
+
+### The northern and eastern rivers (decided 24 Nov 2026)
+Fitted to your drawing and approved the same evening. Two of the old teal suggestions became rivers of their own: the Gethen and the Wend.
+
+![[Levont tributaries - north and east.png]]
+
+| Name | Joins | Name from | What it is |
+| --- | --- | --- | --- |
+| **The Gethen** | new river, north-west coast (was teal a) | Elvish *Gaethavenn*, "wind river" | A short river of the rocky coast, through a small lake |
+| **Houndbrook** | the Gethen | Common tongue | Where the Land Wardens kennel their hounds |
+| **Swordwater** | the Gethen | Common tongue | The former raiders threw their swords in here when they swore peace |
+| **Peatbrook** | the Gethen | Common tongue | Brown bog water |
+| **Horsewash** | the Pren | Common tongue | The Order's knights water their warhorses here |
+| **Glassbrook** | the Pren | Common tongue | Comes out of the Glasswood |
+| **Gildwater** | the Pren | Common tongue | Runs past Gildhem, the festival town |
+| **Reikbach** | the Solvan | German, "the ruler's brook" | The old seat's water |
+| **The Dorran** | the Rissan, its big western arm | Elvish *Dorchenavenn*, "dark river" | The 150 km tributary from the mountains north-east of the capital, through the forest |
+| **Hollowbrook** | the Dorran | Common tongue |  |
+| **Lindbach** | the Dorran | German, "lime-tree brook" | Villages hold court under the lime trees on its banks |
+| **The Kellan** | the Dorran | Elvish *Caillenán*, "little veil" | A thin spot; mist in its wood |
+| **Mealbrook** | the Rissan | Common tongue | Turns the Wendfolk mills |
+| **Bearbrook** | the Aislan | Common tongue | Dire beasts come down to drink |
+| **The Lonnan** | the Aislan, from the eastern lake (was teal f) | Elvish *Loenavenn*, "lake river" |  |
+| **Thieves' Brook** | the Lonnan | Common tongue | The thieves' guild's smuggling route |
+| **Ironbourne** | the eastern lake | Dwarvish *Zhurtharn*, "iron tears"; Old English *-bourne* | Comes down from the dwarf hold |
+| **Coldwell** | the Aislan | Common tongue | Icy springs; folk say the dead drink first |
+| **The Wend** | new river, north-east coast (was teal e) | Old English *wendan*, "to turn" | The Wendmark's own river: Wendmark is "the march of the Wend" |
+
+The one-line notes are suggestion, not canon, until built out.
 
 ## Open questions
 - ~~Accept these rivers, or move any?~~ (Answered: approved 22 Oct, with the feasibility fixes of 24 Oct.)

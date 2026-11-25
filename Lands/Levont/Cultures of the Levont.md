@@ -28,6 +28,20 @@ How people across the [[Levont]] live, worship, bury their dead, keep their word
 - **Local cults:** a religious order of bird worshippers trains captains in the marsh county seat ([[areas of the Levont]], Area 4). It isn't tied to any known god yet.
 - **Church and state:** the state may use the Martyr's "needs of the many" to justify requisition and conscription (5.2).
 
+## Everyday customs (decided 16 Nov)
+Most of what people do isn't theology. These belong to no church, and priests argue about which god, if any, is listening ([[Worldbuilding Principles]]: grounded, not concept-bound; [Signs and Sayings, Batch 1](https://claude.ai/artifact/NN22fgNTShuYQBPrSyoyDX)).
+- **Weather bells:** when hail comes over the hill, the village rings its church bell to turn it away. Every church has a bell rope the sexton may pull in a storm without asking anyone (from Bavaria and Austria's *Wetterläuten*).
+- **The thumb in the dough:** every loaf gets a thumbprint before baking, "so it knows whose it is". Nobody knows why; bakers' children can tell a family's bread by its print.
+- **Grandmother's sayings:** "Never thank the ferryman before you're over." "A shoe on the table brings a stranger." "Sweep in, never out, on a feast day."
+- **Prayer manners:** people say "May the road be dry", never "If you keep the road dry". Country folk end a prayer with "and nothing owed", town folk with "pardon the words"; most say it without thinking, like "bless you".
+- **Drinking customs (decided 16 Nov):**
+    - **The first drop:** the first drop of a new barrel, and of the first cup at any feast, goes on the floor "for whoever's listening". No god is named. Innkeepers say a floor that's never wet brings bad custom.
+    - **The three cups:** a proper feast drinks three cups in order, called by the host: **to the walked** (the dead; the same walking cup as at a funeral), **to the roof** (the host and the house), and **to tomorrow**, drunk standing.
+    - **Never pour your own:** you fill your neighbour's cup and they fill yours. "Pours his own" means a man with no friends, or who trusts none.
+    - **Boasting cups:** late in a wedding feast, guests stand and boast what they will do in the year to come, cup raised. Mostly a joke, but everyone has heard of a boast that came true in a way nobody wanted. Grandmothers say **"Don't toast what you won't keep."** The morning after a wedding, the oath hall often has a queue of worried young men; Ironoath's priests say a boast in drink binds no more than a dream.
+    - Real-world roots: the German *Minnetrunk*, the Norse *bragarfull*, libations, and the Japanese rule never to pour your own. (A cup-warden or toastmaster was considered and not chosen, 16 Nov.)
+- **Each god's own signs** are in its note: [[The Smiling Father#Signs and sayings (decided 16 Nov)]], [[Verdan Ironoath#Signs and sayings (decided 16 Nov)]], [[The Martyr#Signs and sayings (decided 16 Nov)]], [[The Sunturner#Signs and sayings (decided 16 Nov)]], [[The Bud and the Sprout#Signs and sayings (decided 16 Nov)]], [[Greenhand#Signs and sayings (decided 16 Nov)]].
+
 ## Death and burial
 See [[Death and the Afterlife]] for the doctrine.
 - **Souls can change hands (2 Nov).** Whoever turns to another pantheon, of any people, can have their soul claimed by those gods in a bargain.

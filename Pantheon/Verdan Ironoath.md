@@ -26,6 +26,18 @@ God of oaths, loyalty and guardianship. Listed as neutral, but reads as lawful.
 - **Folklore:** "Ironoath heard that." Said when someone makes a careless promise; children are told every promise lands in his book.
 - **Hooks:** a desirenthropy cult tries to learn what is written in his book; a forged oath turns up in a lord's chapel; a god disputes a soul and Ironoath's record is the only witness.
 
+## Signs and sayings (decided 16 Nov)
+His everyday worship is about deals and boundaries, not soul-oaths ([[Folklore Lessons]] lesson 8; worked out in [Signs and Sayings, Batch 1](https://claude.ai/artifact/NN22fgNTShuYQBPrSyoyDX)).
+- **What people ask him for:** fair dealing at market, a boundary that stays put, a contract that holds, a promise kept.
+- **Sign, the pen-stroke:** two fingers drawn across the open palm after a handshake seals a real deal.
+- **Sayings:** "Ironoath heard that" (said to tease a child who promises too much). Grandmother's saying: "Spit and shake, and it's done", for children's swaps, which no god cares about.
+- **Marker of the holy, boundary stones:** every field, parish and county edge is marked by a stone with his tablet cut into it. Moving one is a crime worse than theft.
+- **Rite, walking the stones:** once a year the parish walks its bounds, and at each stone a child is bumped against it, so someone remembers where it stands for the next sixty years (from England's "beating the bounds").
+- **Taboo:** never sit on a boundary stone, never set a cart wheel against one.
+- **At the oath hall:** three breaths of silence before a binding oath. Oath-heavy customs (safe words, vows over drink, a tucked thumb, oath-bands) were set aside 16 Nov, for the oath halls or the dwarves later.
+- **Light and shadow:** a word that can be trusted; a boundary that keeps the poor off land their grandparents farmed. Villages say the stones were set by the lords' surveyors, not by any god.
+- **Hooks:** a stone moved in the night, and two villages remember different children bumped against it; a lord walks the bounds with hired children who "remember" his line; a railway cutting that must go through a boundary stone.
+
 ## Connections
 - [[The Sundering]]: wartime oaths and orders that were never revoked.
 - [[Order of the Rising Sun]]: whose oaths do the Knights hold?

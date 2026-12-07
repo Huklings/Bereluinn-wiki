@@ -33,30 +33,31 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header: Cormorant Garamond
+      body: Alegreya Sans
       code: IBM Plex Mono
     colors:
+      # "Map table": parchment chart by day, lamplit sea chart by night.
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#f1ebdb"
+        lightgray: "#dcd3bc"
+        gray: "#9e9580"
+        darkgray: "#3c4741"
+        dark: "#222d29"
+        secondary: "#2f5d6b"
+        tertiary: "#5f8a68"
+        highlight: rgba(95, 138, 104, 0.14)
+        textHighlight: "#e6cf7a88"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#131b1c"
+        lightgray: "#283432"
+        gray: "#5b6a64"
+        darkgray: "#ced6cb"
+        dark: "#e9ebe0"
+        secondary: "#8db7c1"
+        tertiary: "#98bd8c"
+        highlight: rgba(141, 183, 193, 0.12)
+        textHighlight: "#7a6a2a88"
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -124,7 +125,7 @@ plugins:
   - source: "@quartz-community/quartz-fonts"
     enabled: true
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false # replaced by the map table look in custom.scss
     options:
       theme: its-theme
       mode: both

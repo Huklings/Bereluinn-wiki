@@ -1,0 +1,152 @@
+@use "./variables.scss" as *;
+
+// ---------------------------------------------------------------------------
+// Map table: an aged sea chart laid out on a table.
+// Colours and fonts live in quartz.config.yaml (theme.colors / typography);
+// this file adds paper, chart lines, ornament and a wider reading column.
+// The deploy workflow copies it to quartz/styles/custom.scss.
+// ---------------------------------------------------------------------------
+
+:root {
+  --chart-line: rgba(47, 93, 107, 0.07);
+  --chart-line-strong: rgba(47, 93, 107, 0.14);
+  --frame: #8c7a55;
+  --paper-shadow: rgba(60, 45, 20, 0.18);
+  --vignette: rgba(120, 95, 50, 0.16);
+}
+:root[saved-theme="dark"] {
+  --chart-line: rgba(143, 184, 194, 0.05);
+  --chart-line-strong: rgba(143, 184, 194, 0.1);
+  --frame: #5f7a70;
+  --paper-shadow: rgba(0, 0, 0, 0.5);
+  --vignette: rgba(0, 0, 0, 0.45);
+}
+
+// Paper: faint latitude/longitude grid plus a darkened edge, like a chart
+// that has sat on the table for a while.
+body {
+  background-color: var(--light);
+  background-image:
+    radial-gradient(ellipse at center, transparent 55%, var(--vignette) 100%),
+    linear-gradient(var(--chart-line-strong) 1px, transparent 1px),
+    linear-gradient(90deg, var(--chart-line-strong) 1px, transparent 1px),
+    linear-gradient(var(--chart-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--chart-line) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    160px 160px,
+    160px 160px,
+    32px 32px,
+    32px 32px;
+  background-attachment: fixed;
+}
+
+// Wider page and slimmer side panels so the centre column (and maps) get room.
+.page {
+  max-width: 1880px;
+
+  & > #quartz-body {
+    @media all and ($desktop) {
+      grid-template-columns: 280px minmax(0, 1fr) 280px;
+      column-gap: 2rem;
+    }
+  }
+}
+
+// The reading column sits on a sheet of chart paper with a double rule frame.
+.center {
+  @media all and not ($mobile) {
+    box-sizing: border-box;
+    background: color-mix(in srgb, var(--light) 88%, #fff 12%);
+    border: 1px solid var(--frame);
+    outline: 1px solid color-mix(in srgb, var(--frame) 45%, transparent);
+    outline-offset: 5px;
+    box-shadow: 0 10px 30px var(--paper-shadow);
+    padding: 0.5rem 2.5rem 2rem;
+    margin-top: 2rem;
+  }
+}
+:root[saved-theme="dark"] .center {
+  @media all and not ($mobile) {
+    background: color-mix(in srgb, var(--light) 92%, #000 8%);
+  }
+}
+
+// Serif, engraved-looking headings.
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+article > h1,
+.article-title {
+  font-size: 2.4rem;
+  font-variant: small-caps;
+  text-align: center;
+  margin-bottom: 0.25rem;
+}
+.article-title::after {
+  // a little compass-rose divider under the page title
+  content: "— ✦ —";
+  display: block;
+  font-size: 1rem;
+  color: var(--tertiary);
+  letter-spacing: 0.4em;
+  margin-top: 0.4rem;
+}
+article h2 {
+  border-bottom: 1px solid color-mix(in srgb, var(--frame) 60%, transparent);
+  padding-bottom: 0.2rem;
+}
+article h3 {
+  color: var(--secondary);
+}
+
+.page-title {
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  font-size: 2rem;
+}
+
+// Links read like chart annotations: ink coloured, no pill background.
+a.internal {
+  background-color: transparent;
+  padding: 0;
+  border-bottom: 1px dotted color-mix(in srgb, var(--secondary) 60%, transparent);
+  &:hover {
+    border-bottom-style: solid;
+  }
+}
+
+// Maps and other images: full column width, framed like a pinned chart.
+article img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  border: 1px solid var(--frame);
+  box-shadow: 0 6px 18px var(--paper-shadow);
+  cursor: zoom-in;
+}
+
+blockquote {
+  border-left-color: var(--tertiary);
+}
+.callout {
+  border-radius: 2px;
+}
+
+table {
+  border: 1px solid var(--frame);
+}
+thead {
+  font-variant: small-caps;
+}
+
+// Side panels: quieter so the chart is the focus.
+.left .explorer,
+.right {
+  font-size: 0.95rem;
+}

@@ -24,6 +24,11 @@ Old English *wendan*, "to turn, to wander", plus *mearc*, "border land". The lan
 - **People miss the paths.** The halffolk's luck works on the whole people: travellers take a wrong fork, and end up back where they started.
 - **Guides.** Wendfolk guides are how outsiders get in.
 
+## Trade and brews (decided 26 Nov)
+- **Wendmeadow**, in the meadows west of the Aislan, and the brewing town of **Mendelburry** on the lower Wend near the north coast (the Menberry family) ([[Halffolk#Work and trades]]).
+- The **Hardhand** dwarves' pipeweed farm sits on the slopes of the north-eastern mountains above the Ironbourne.
+- Wendmark grain goes by sea and river, outside the council's reach; no railroad runs here. Map and details: [[Economy of the Levont]].
+
 ## Suggestions (not canon)
 - **The roads wend away.** The fog comes in, a fork looks wrong, and you're back at the market town. Maps of the area never quite agree.
 - **A ring of border market towns** where outsiders and Wendfolks meet and trade. Tonfolk traders from the cities, carters and brewing contests all gather there.

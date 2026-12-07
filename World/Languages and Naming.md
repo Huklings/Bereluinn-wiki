@@ -308,12 +308,29 @@ These are our own, deliberately different from Khazalid's (*-az* for a thing, *-
 | **Thrundrom** | Dwarvish | oath hall | [[The Ackerdean]] |
 | *Liavaird*, worn down to **the Lavard** (12 Nov) | Elvish | high mountain (*liav* + *aird*); locals think it means "lord" and call it the Old Lord | [[Dyklan]] |
 | **Dyklan** (12 Nov) | Common tongue | "Dykelands", shortened over time | [[Dyklan]] |
+| *Muirenloen*, worn down to **the Murlon** (6 Dec) | Elvish | sea-lake; Levont traders say the Inland Sea | [[Lakes of the Levont]] |
+| *Glaesloen*, worn down to **the Glaslon** (6 Dec) | Elvish | green lake | [[Lakes of the Levont]] |
+| *Coelloen*, worn down to **the Collon** (6 Dec) | Elvish | wood lake | [[Lakes of the Levont]] |
+| *Bearnloen*, worn down to **the Barlon** (6 Dec) | Elvish | pass lake; Marchers think "bear lake" | [[Lakes of the Levont]] |
+| *Cloeloen*, worn down to **the Clolen** (6 Dec) | Elvish | stone lake | [[Lakes of the Levont]] |
+| *Loen*, worn down to **the Lone** (6 Dec) | Elvish | simply "the Lake" | [[Lakes of the Levont]] |
+| *Dorchenloen*, worn down to **the Dorlon** (6 Dec) | Elvish | dark lake | [[Lakes of the Levont]] |
+| *Préanloen*, worn down to **the Prellon** (6 Dec) | Elvish | crow lake | [[Lakes of the Levont]] |
+| *Tóvarloen*, worn down to **the Torlon** (6 Dec) | Elvish | well lake | [[Lakes of the Levont]] |
+| *Senloen*, worn down to **the Sellen** (6 Dec) | Elvish | old lake | [[Lakes of the Levont]] |
+| *Gléanloen*, worn down to **the Glenlow** (6 Dec) | Elvish | valley lake | [[Lakes of the Levont]] |
+| *Gormelloen*, worn down to **the Gormlon** (6 Dec) | Elvish | blue lake | [[Lakes of the Levont]] |
+| *Grielloen*, worn down to **the Grellon** (6 Dec) | Elvish | sun lake | [[Lakes of the Levont]] |
+| *Óraloen*, worn down to **the Orlen** (6 Dec) | Elvish | gold lake | [[Lakes of the Levont]] |
+| *Dovainloen*, worn down to **the Dovlon** (6 Dec) | Elvish | deep lake | [[Lakes of the Levont]] |
 | **the Giants' Dyke** (12 Nov) | Common tongue | Old English *dīc*, ditch and bank. Spare: *Thursdike*, from *þyrs*, giant (*Etten-* avoided: Tolkien) | [[Dyklan]] |
 
 ## Spare names
 Names you like that are free to use for something else:
 - **Talweir** (19 Oct). It was the working name for [[Lorweir]] in some notes.
 - **Thrundromar** (22 Oct). Dwarvish: *thrun* "oath" + *drom* "hall" + *-ar* "vessel", "the vessel of the hall-oath". It sounds like an object; save it for an item.
+- **Corcaven** (26 Nov). Elvish, "marsh house" (Irish *corcach*, marsh); humans wear it down to Corkhaven. A placeholder for an elven house still to be made.
+- **Aeldúilven** (26 Nov). Elvish, "sun-leaf house" (*Ael-* marks a sun house). A placeholder for an elven house still to be made.
 - **Cuímel** (29 Oct). Elvish, from Gaelic *cuimhne*, "memory". It was the name for an elven god of memory, dropped when that god became [[Gaesín]].
 
 ## Open questions

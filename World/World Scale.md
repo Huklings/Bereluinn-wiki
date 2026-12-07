@@ -156,7 +156,7 @@ A first estimate for the Levont, using medieval England as the check: about 4 to
 The land shares are rough guesses from the map, to correct once terrain is drawn. What follows from about 5.6 million:
 - **About 90% farm.** That's roughly 20,000 to 25,000 villages of 200 to 250 people, most never drawn on the map ([[Fantasy Forge Lessons]]).
 - **About 10% live in towns:** around 550,000 townspeople.
-- **The capital:** 50,000 to 80,000 if the railroad and farm slots D and F feed it. That's a metropolis by the Fantasy Forge's measure. Without the rails, cap it nearer 20,000 to 30,000.
+- **The capital:** ~~50,000 to 80,000 if the railroad and farm slots D and F feed it.~~ **About 25,000 (decided 27 Nov):** its own heartland, the bay's fishing and coastal boats nearly feed it; the railway is a convenience ([[Economy of the Levont#Feeding Neuhof (decided 27 Nov)]]).
 - **County seats:** 8,000 to 20,000 each. **Market towns:** 40 to 60 of them, 1,000 to 5,000 people.
 - **A full field army:** medieval realms put about 0.2 to 0.5% of their people into one army. Estimates for Edward III's army at Crécy (1346) mostly fall between about 7,000 and 15,000 men, from a kingdom of 4 to 5 million. For the Levont that's about **11,000 to 28,000 soldiers**, all the counties and the Order together.
 
@@ -165,7 +165,7 @@ The land shares are rough guesses from the map, to correct once terrain is drawn
 ## Open questions
 - ~~Accept this scale?~~ (Decided 22 Oct: yes.)
 - Is the capital at about 48°N, and do the winds blow from the west?
-- Which slots does the railroad reach, and which counties are still on foot?
+- ~~Which slots does the railroad reach, and which counties are still on foot?~~ A spine and four arms; no rail to Wendmark, Dyklan, Merelon or the rocky coast (26 Nov, [[Economy of the Levont]]).
 - Is the outpost's indigo grown on the southern continent?
 - How fast do hobgoblins breed, and how many does Lorweir really hold?
 

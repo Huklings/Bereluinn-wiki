@@ -114,7 +114,7 @@ Where every clan lives, or lived, and what it sells. Most clans have lost their 
 ### Standing holds in the Levont (three)
 | Clan | Where | What it sells or controls |
 | --- | --- | --- |
-| **Veingold** (Gulmukhoz) | The central uplands | Gold, coin and loans. The money |
+| **Veingold** (Gulmukhoz) | The central uplands | Gold, coin and loans. The money. They strike the union's coin, the mark, under the lease ([[Economy of the Levont]], 26 Nov) |
 | **Emberbeard** (Brakhoz) | The mountains northeast of the capital | Coal, and the shard furnaces that drive the trains. The railroad can't run without them, so the council needs them as much as it needs the Veingold |
 | **Salthollow** (Zaldukhoz) | The ridge above Darlon, the salt lake | Salt and Fire Dust. Salt is a staple every kitchen needs, and the salt camps' miners are their neighbours ([[Rivers of the Levont]]) |
 

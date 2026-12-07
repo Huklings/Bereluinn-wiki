@@ -38,6 +38,7 @@ A union of six counties under a council, held together by a disputed founding st
 - [[Order of the Rising Sun]]: a private army holding the northern marches of [[The March]], which the council does not command.
 - [[Green Wardens]]: a national order guarding the preserves.
 - [[Navies of the Levont]]: county navies and the capital's standing fleet (26 Oct).
+- [[Economy of the Levont]]: the mark, exports, salt, grain, rail, the blue run and feeding Neuhof (26 to 27 Nov).
 - The churches of the [[Pantheon]].
 
 ## History

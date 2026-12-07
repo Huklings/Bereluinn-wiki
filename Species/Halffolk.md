@@ -60,6 +60,7 @@ One small people living two lives: the **Wendfolk**. Pathfinder's gnomes and hal
 - **Hospitality.** Halffolk feed guests and try to leave things better than they found them. That is why so many of the Levont's other peoples approve of them.
 
 ### Work and trades
+- **The two great halffolk brews (decided 26 Nov), both renowned:** **Wendmeadow** (ale, lager and **Shimmy**, the world's shandy), from Wendmeadow in the meadows of [[Wendmark]] west of the Aislan; and **Mendelburry** (stout, ale and lager), from the town of Mendelburry on the lower Wend, brewed by the **Menberry** family. Wendfolk ale is one of the Levont's exports ([[Economy of the Levont]]).
 - **Brewing.** The halffolk and the [[Dwarves]] compete over ale. Dwarf brews are dark and thick, like stouts. Elves brew ales and wine too, and humans brew wine and ale but aren't as renowned.
 - **Tonfolk messengers** are valuable: their luck helps them arrive on time and find the person.
 - **Detectives are rare.** A halffolk makes a fine investigator, but conflict usually subtracts, so few want the work.

@@ -50,6 +50,7 @@ Sun-touched elves. Proud and adventurous. Their kingdom fell, and they now live 
 - [[areas of the Levont]]: Area 4's marshes once held large, glamorous elven cities and are now home to forest-loving elves.
 - [[The Contest of the 41 Pillars]]
 - [[Finelor]]: the other elven people.
+- [[Economy of the Levont]]: **Néalven** ("cloud house"), an Aelnor house of the marsh cities, grows an elven pipeweed to rival the Hardhand dwarves' leaf (decided 26 Nov).
 - [[The Channels]]: the elves were never asked when the dwarves cut channels along the rivers they named. They still seethe (26 Oct).
 
 ## Open questions

@@ -37,6 +37,8 @@ The council lives partly on rent from the underground right, and the Veingold ar
 
 Other dwarf clans add weight: the Emberbeard keep the trains running and the Salthollow hold the salt ([[Dwarves#The holds (decided 25 Oct)]]).
 
+**The mint and the stores (decided 26 Nov):** the Veingold strike the union's coin, **the mark**, under the lease with the council's stamp, and the council keeps salt and grain in **union stores** in every county. See [[Economy of the Levont]].
+
 ## Suggestions (not canon)
 - **The broker's heir presides.** The ruling house of the unifying country chairs the council as first among equals. The capital's pride and the counties' resentment both follow from that.
 - **The council's real levers** in a land of strong counties are the things no county can own alone: the way stations, the [[The Railroad|railroad]], foreign relations, and the unrevoked wartime emergency powers.

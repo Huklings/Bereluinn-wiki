@@ -11,7 +11,7 @@ status: draft
 
 # The Indigo Outpost
 
-A small coastal outpost whose people belong to the [[Levont]] but live miles from it, making their living from the indigo dye trade. It has no name yet. The name should come from that tension: Levont by loyalty, coastal by daily life.
+A small coastal outpost whose people belong to the [[Levont]] but live miles from it, making their living from the indigo dye trade. **Named Neukaufwerth** (decided 27 Nov): "New Kaufwerth", held by a branch of House Strommund, the **von Neukaufwerth**. Locals say **Neukauf**; sailors still say "Blue Hands". Strommund carries the indigo on the **blue run** from Mutterhafen to Comber under a council charter, and one of the branch keeps a seat on the indigo coast, sometimes feeling an exile ([[Economy of the Levont#Indigo: the blue run (decided 26 to 27 Nov)]]).
 
 The first research is in the doc [Worldbuilding: The Levont](https://claude.ai/code/artifact/7901a3cd-349a-4a4a-95b2-b4078f9db570).
 
@@ -51,7 +51,7 @@ In English for now. Each gets translated once the outpost's language is set ([[L
 - How far away is the outpost, and how often do people travel back?
 - Does the outpost grow the indigo itself, or buy leaves from coastal locals and process them?
 - Who are the coastal neighbors, and what language do they speak? That decides the outsiders' name.
-- Which Levont town did the settlers come from?
+- ~~Which Levont town did the settlers come from?~~ Kaufwerth, a Strommund town (27 Nov).
 
 ## Sources
 - [Indigo cultivation overview](https://www.gravitee.io/corpus/gen-14/1790-in-india/indigo-cultivation.html)

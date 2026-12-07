@@ -16,7 +16,7 @@ status: draft
 Trains cross the [[Levont]], powered by [[Moon Shards]].
 
 ## What we know
-- **The first line opened about 50 years ago** (decided 22 Oct, see [[Timeline]]). Old people remember the first train.
+- ~~The first line opened about 50 years ago (decided 22 Oct).~~ **The first line opened about year 708, about four years ago** (decided 28 Nov in the timeline review, see [[Timeline]]). It is a recent thing.
 - The trains run on moon shards.
 - **It's the Levont's fastest way to answer an attack.** Without it, a full army takes 4 to 8 weeks to reach the March. See [[World Scale]].
 - Walking across the Levont takes about four weeks; the train takes about two days ([[World Scale]]).
@@ -29,14 +29,17 @@ Every station is a grant from the council. A lord or town with a station gets ri
 
 Still open: who signs a charter, and can a county refuse a line through its land?
 
+## The lines (decided 26 Nov)
+A **spine** from Neuhof to Comber (the first line), and **four arms**: to the March gate (soldiers), the Veingold mines (iron, guns, marks), the salt steppe (salt, Fire Dust) and the Emberbeard coal. No rail to Wendmark, Dyklan, Merelon or the rocky coast. House Strommund is irritated. *Suggestion:* the arms are charted but still being built. Map and details: [[Economy of the Levont#Rail: a spine and four arms (decided 26 Nov)]].
+
 ## Connections
 - [[Moon Shards]]: its fuel.
 - [[Order of the Rising Sun]], the council: who controls the lines matters to both.
 
 ## Open questions
 - Who built it, who owns it, and who runs it: the council, a company, a guild, the Order? (14.7)
-- Did the first line run from the capital to the estuary? The capital can't be fed by river, and the sea route round the east takes 9 to 13 days ([[Rivers of the Levont]]).
-- Where do the lines run, and which regions have no railroad?
+- ~~Did the first line run from the capital to the estuary?~~ Neuhof to Comber (26 Nov). The capital can't be fed by river, and the sea route round the east takes 9 to 13 days ([[Rivers of the Levont]]).
+- ~~Where do the lines run, and which regions have no railroad?~~ (26 Nov, above.)
 - Who supplies the shards, and what happens to the trains in a shortage?
 - Shards are stable and clean, so the trains do not thin [[The Veil]]. Could a misuse of shards on the railroad still be dangerous?
 - Does it carry soldiers? What did it change about war and the old war machine? (1.3)

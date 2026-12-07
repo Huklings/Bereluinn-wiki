@@ -60,6 +60,8 @@ jobs:
       - name: Install Quartz plugins
         working-directory: quartz
         run: npx quartz plugin install
+      - name: Make dark mode the default
+        run: python3 -I vault/.github/scripts/dark_default.py quartz
       - name: Build site
         working-directory: quartz
         run: npx quartz build -d ../vault -o public

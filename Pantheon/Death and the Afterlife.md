@@ -37,7 +37,7 @@ How death, souls and resurrection work. Several gods and peoples have a piece of
 ### To check
 - **Resurrection and rebirth.** The vault says elves can be resurrected, except the [[Northern Elves]]. With a fixed pool of souls, does resurrection pull a soul back out of the queue?
 - **The northern elves lost rebirth too (decided 26 Oct).** Instead they use necromancy to draw the soul out of the body and bind it to a body, much like lichdom ([[Northern Elves]]).
-- **Who made the elves?** The gods are the wizards of old, who ascended. If the elves' maker was one of them, were there elves before the ascension? See [[Elven Pantheon]] and [[Timeline#The Ascension War (open, 26 Oct)]].
+- **Who made the elves?** The gods are the wizards of old, who ascended. If the elves' maker was one of them, were there elves before the ascension? See [[Elven Pantheon]] and [[Timeline#The Ascension War (answered 10 Dec 2026: option 1)]].
 - **Does it apply to every elf?** [[Aelnor]], [[Finelor]] and the northern elves. *12 Nov:* the Finelor slowly turn back into elves ([[Finelor#Turning back into elves (decided 12 Nov 2026)]]); suggested, not canon, that the fading happens through rebirth, as their dunked souls wash out over many lives.
 
 ## Souls can change hands (decided 2 Nov)

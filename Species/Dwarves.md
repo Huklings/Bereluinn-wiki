@@ -183,11 +183,14 @@ The dwarves may sit in the Levont's council, but they are still a secluded peopl
 - **Still suggestion:** Shieldbrow's hold *Gad-Ozgar* in the central range with a Low Hall on each flank; Cragwatch's hidden watch-halls; which other holds are hidden.
 
 ### Abandoned in the Sundering (decided 25 Oct)
-**Opalhand, Stonehewn and Hardhand** didn't lose their holds to an enemy. They left them during [[The Sundering]], about 600 years ago, rather than be attacked and lose their people. Better a living clan than a full ash wall.
+**Opalhand, Stonehewn and Hardhand** didn't lose their holds to an enemy. They left them during [[The Sundering]], about 712 years ago (re-dated 10 Dec), rather than be attacked and lose their people. Better a living clan than a full ash wall.
 - **Half-remembered:** the stories survive, the roads to the holds don't. Each clan knows it *had* a hold, and roughly where. Nobody has been back, and the exact places are lost.
 - **What's still inside:** they left in a hurry, so the ash walls, forges and treasures may still be there. Whoever finds an abandoned hold first, dwarf or not, finds a clan's dead.
 - **They care; they are too few (decided 9 Nov).** The dwarves want their lost and abandoned holds back. What stops them is numbers: the clans are too few and too short of hands to retake and staff them, not indifferent.
 - **A different shame:** these clans didn't fall, they chose to go. Some dwarves call that wisdom, others cowardice. The exiles who fought and lost (Ironhearth, Ashkeep) don't always welcome the ones who walked away.
+
+### Opalhand's grudge against elvenkind (decided 10 Dec 2026)
+**Opalhand holds a big grudge against all elvenkind.** Their lands in the far west of [[The Veiled Frontier]] overlapped the Airden kingdom ([[Aelnor#The Airden (decided 13 Nov 2026)]]). The Airden warred with the others and claimed land, so Opalhand fought them a lot. The grudge is against every elf, not only the Aelnor. It is **not** tied to [[The Contest of the 41 Pillars]].
 
 ### Broadback: taken by a duke (decided 25 Oct)
 The Broadback's hold fell recently, within living memory, to one of the Veiled Frontier's petty dukes.
@@ -287,7 +290,7 @@ Four clans developed in detail. The rest stay one line each for now.
 
 ## Open questions
 From [[Open Questions]]. Numbers match the source doc.
-- **11.2** (Partly answered 22 Oct) Created in the Elden Era, thousands of years ago. Freed about 600 years ago, as the dragons fell in the Sundering ([[Timeline]]). Still open: who freed them, and when they joined the Levont.
+- **11.2** (Partly answered 22 Oct) Created in the Elden Era, thousands of years ago. Freed about 712 years ago (year 0), as the dragons fell in the Sundering ([[Timeline]]). Still open: who freed them, and when they joined the Levont. **Who freed them is a very important event that you will write yourself** (10 Dec): left open on purpose.
 - **11.4** (Partly answered 19 Oct) Names and dragon-era labor are drafted above. Still open: develop three or four clans in detail.
 - **11.5** (Answered 25 Oct) Yes. The clans without a standing hold live in Levont towns and cities, and the standing holds trade for human grain. See [[#Who feeds the holds (decided 25 Oct)]].
 - **11.6** Which clans followed which lords in the war?

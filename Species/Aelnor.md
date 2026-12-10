@@ -43,6 +43,9 @@ Sun-touched elves. Proud and adventurous. Their kingdom fell, and they now live 
 - The rework is a wound for some elves. Power-hungry elves want to restore the Airden's glory.
 - No one knows, elves included, whether the ancient Airden ever died; claimed memories of Airden souls disagree.
 
+## The Airden kingdom and the Aelnor kingdom (decided 10 Dec 2026)
+The Airden had **one kingdom**, which broke into pieces. The Aelnor are the remade ("devolved") Airden, or part of them, and **the Aelnor kingdom was made of pieces inherited from the Airden kingdom**. Those pieces lay on the north-eastern continent and in the western and southern [[The Veiled Frontier|Veiled Frontier]]. Its size and exact split are undecided. The Airden's land wars overlapped the dwarf clan Opalhand's lands, which is why Opalhand holds a grudge against all elvenkind ([[Dwarves]]). *Suggestion, not canon:* the Aelnor kingdom fell about 250 AP ([[Timeline]]).
+
 ## Connections
 - [[Senven]]: the Witness House, Aelnor notaries who must witness every great charter in the Levont (25 Oct).
 - [[Northern Elves]]: the elves who joined the betrayer gods. Unlike them, other elves can be resurrected.
@@ -55,7 +58,7 @@ Sun-touched elves. Proud and adventurous. Their kingdom fell, and they now live 
 
 ## Open questions
 From [[Open Questions]]. Numbers match the source doc.
-- **10.3** Was the Aelnor kingdom one of the old countries? Who holds its lands now?
+- **10.3** (Partly answered 10 Dec: the kingdom was pieces inherited from the Airden kingdom, see above.) Was the Aelnor kingdom one of the old countries? Who holds its lands now? Its size and split are undecided.
 - ~~**10.4** How long do elves live?~~ (Answered 26 Oct: about 400 years, then reborn. No living elf saw the Sundering, but strong souls may remember it. See [[Death and the Afterlife#Elves are reborn (decided 26 Oct)]].)
 - **10.10** (Partly answered 29 Oct) Elves worship the Sunturner, and the Aelnor alone invoke her in battle. Sun is still crowded.
 - **10.11** (Answered) No. The Order's old country was a human kingdom with no elves. Why did sun elves join the Order later?

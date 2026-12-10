@@ -17,6 +17,7 @@ Trains cross the [[Levont]], powered by [[Moon Shards]].
 
 ## What we know
 - ~~The first line opened about 50 years ago (decided 22 Oct).~~ **The first line opened about year 708, about four years ago** (decided 28 Nov in the timeline review, see [[Timeline]]). It is a recent thing.
+- **The technology came from outside the Levont** (decided 4 Dec): it arrived recently. How, why and from where is still open. *Suggestion, not canon (parked 4 Dec to consider later):* a Meiji-style path: a foreign ship shock, a mission sent abroad, and hired foreign engineers.
 - The trains run on moon shards.
 - **It's the Levont's fastest way to answer an attack.** Without it, a full army takes 4 to 8 weeks to reach the March. See [[World Scale]].
 - Walking across the Levont takes about four weeks; the train takes about two days ([[World Scale]]).
@@ -37,6 +38,7 @@ A **spine** from Neuhof to Comber (the first line), and **four arms**: to the Ma
 - [[Order of the Rising Sun]], the council: who controls the lines matters to both.
 
 ## Open questions
+- Where did the technology come from, and how and why did it arrive? (Open, 10 Dec.)
 - Who built it, who owns it, and who runs it: the council, a company, a guild, the Order? (14.7)
 - ~~Did the first line run from the capital to the estuary?~~ Neuhof to Comber (26 Nov). The capital can't be fed by river, and the sea route round the east takes 9 to 13 days ([[Rivers of the Levont]]).
 - ~~Where do the lines run, and which regions have no railroad?~~ (26 Nov, above.)

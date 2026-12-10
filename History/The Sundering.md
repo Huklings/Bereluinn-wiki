@@ -52,7 +52,7 @@ The name for the whole war at the end of [[The Elden Era]], and for the way it e
 - **10.5** (Partly answered) A mix, centered on wizards opposed to the tapestries. Who led them? See [[Sides of the Sundering]].
 - In what order did the calamity, the apotheosis and the breaking of magic happen?
 - How long did the war itself last?
-- Is "the ascension war" another name for the Sundering? (26 Oct, see [[Timeline#The Ascension War (open, 26 Oct)]].)
+- ~~Is "the ascension war" another name for the Sundering?~~ (Answered 10 Dec: yes, it is what ordinary Levont folk call the Sundering. See [[Timeline#The Ascension War (answered 10 Dec 2026: option 1)]].)
 - **1.3** What did the old war machine look like, with magic at full strength?
 - **3.2** Which lords were elevated, left out, or refused?
 - **11.6** Which dwarf clans followed which lords?

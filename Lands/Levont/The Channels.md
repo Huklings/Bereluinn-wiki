@@ -33,7 +33,7 @@ Dwarf-cut waterways along the Levont's old elven rivers. The elves were never as
 ## Things to check
 - **Who was in charge when they were dug?** The dwarves were enslaved by the [[Dragons]] until they were freed at the end of [[The Sundering]]. If the channels were cut during that war, the dwarves were either still thralls digging on dragon orders, or newly free and fighting. If it was under dragon command, the dwarves *couldn't* have asked, and the elves' grudge is aimed at the wrong people. A twist for later, if anyone ever finds out.
 - **The capital and the railroad.** [[Rivers of the Levont]] says the capital can't be fed by water, because the rivers north of the divide run north and the farm rivers run south. That is why the capital lives on the railroad. A working channel across the divide would undo that. Broken or silted channels across the divide keep the railroad vital, and make reopening them a fight worth having.
-- **The date** hangs on the timeline question ([[Timeline#The Ascension War (open, 26 Oct)]]).
+- **The date:** the Channels date to the Sundering, which ended in year 0, about 712 years ago (decided 10 Dec, [[Timeline#The Ascension War (answered 10 Dec 2026: option 1)]]).
 
 ## Connections
 - [[Rivers of the Levont]]
